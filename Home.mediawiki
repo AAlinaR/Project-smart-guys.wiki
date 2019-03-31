@@ -8,33 +8,113 @@ Welcome to the project wiki!
 Написание программы включает в себя разработку алгоритмов и перевод алгоритмов в инструкции программирования или код. Алгоритм описывает, как проблема решается путем перечисления действий, которые необходимо предпринять, и порядка их выполнения. Алгоритмы могут помочь программисту распланировать программу, прежде чем писать ее на языке программирования. 
 =Код программы=
 <source lang=java>
-public class Group {
-	public static void main(String[] args) { 
-			System.out.println("Group number 2:"); 
-		                System.out.println("1. Akhatova A.R.");
-				System.out.println("2. Akmalieva A.A.");
-				System.out.println("3. Mugafarova Z.N.");
-				System.out.println("4. Sirotina A.A.");
-				System.out.println("5. Sultanov A.A");
-				System.out.println("6. Yafaeva L.Z");
-	}
-} 
+import java.util.Scanner;
+public class Group2 {
+		public static void main(String[] args) {
+			Scanner in = new Scanner(System.in);
+			System.out.print("Ââåäèòå ïëîùàäü êðóãà: ");
+			int S = in.nextInt();
+			double D, L;
+			double p=3.14;
+			D=Math.sqrt((4*S)/p);
+			L=p*D;
+			System.out.printf("Äèàìåòð: " + D + " Äëèíà îêðóæíîñòè: " + L);
+			}
+			}
 </source>
-=Почему GitHab  и что это такое вообще?=
-* GitHub — это веб-сайт, на котором размещены миллиарды строк кода.
-* GirHab - это платформа для разработчиков программного обеспечения, основанная на GIT.
-
-Короче говоря, он используется для размещения кода, либо для совместной работы над кодом других людей. 
-
+=Как это работает?=
+Алгоритм вычисления диаметра и длины круга можно описать следующим образом: 
+* Прочитать площадь круга
+* Вычислить, используя следующие формулы: (вставить формулы) 
+* Показать результаты. 
+Первое и главное, с чем нам нужно познакомиться, — класс ''java.util.Scanner''.
+==Что такое '''java.util.Scanner'''?==
+Его функциональность очень проста. Он, словно настоящий сканер, считывает данные из источника, который ты для него укажешь. Например, из строки, из файла, из консоли. Далее он распознает эту информацию и обрабатывает нужным образом. Поэтому код будет выглядеть так: !!!картинка!!!
+import java.util.Scanner;
 ----
-<u>
-::'''Вы спросите в чем же подвох использования GitHab? Читайте...'''
-</u>
-#''Самая основная причина выбора GitHab - это личные предпочтения
-#'' Огромный сетевой эффект
-#''Технические причины:
-::-''Открытый исходный код
-::-''Удобство платформы
+==Определение класса==
+Каждая Java программа начинается с определения класса, в котором за ключевым словом class следует имя класса. Выберем «Nomer1”, как имя класса: !!!картинка!!!
+import java.util.Scanner;
+public class Nomer1 {
+==Метод==
+Каждая программа Java должна иметь основной (main) метод, в котором начинается выполнение программы. Следовательно, программа будет выглядеть так: !!!картинка!!!
+import java.util.Scanner;
+public class Nomer1 {
+public static void main (String [] args)
+{
+java.util.Scanner позволяет считывать данные с различных потоков. Поэтому, создадим переменную типа Scanner следующим образом: !!!картинка!!!
+import java.util.Scanner;
+public class Nomer1 {
+public static void main (String [] args)
+{
+Scanner inScanner = new Scanner(System.in);
+
+Используя далее переменную inScanner можем считывать классы. В своём проекте мы используем метод класса nextInt(). Он будет возвращать число типа int, считанное из входного потока. 
+
+-------
+-------
+Программе необходимо прочитать площадь, введённую пользователем с клавиатуры. Это поднимает два важных вопроса:
+#''Чтение площади.
+#''Сохранение значения площади в программе.
+
+Сначала рассмотрим второй вопрос. Чтобы сохранить площадь, программе нужно объявить символ, который называется переменной. Переменная представляет значение, хранящееся в памяти компьютера.
+
+Вместо использования “D”, “S” и “L” в качестве имен переменных выберем описательные имена: в этом случае «diameter» для диаметра, “length” для длины и «area» для площади. Чтобы компилятор знал, чем являются radius, length и area, укажите их типы данных. Это тип данных, хранящихся в переменной, будь то целое, действительное число или что-то еще. Это называется объявлением переменных. Java предоставляет простые типы данных для представления целых чисел, действительных чисел, символов и булевых типов. Эти типы известны как примитивные типы данных или фундаментальные типы.
+
+Реальные числа (т. е. числа с десятичной точкой) представлены с использованием метода, известного в компьютерах как плавающая точка. Таким образом, реальные числа также называются числами с плавающей точкой. Используем ключевое слово double для объявления переменной с плавающей запятой. Объявим «diameter» и “length” как double, а переменную «area» как int. Следовательно, программа может быть расширена следующим образом: !!!картинка!!!
+import java.util.Scanner;
+public class Nomer1 {
+public static void main (String [] args)
+{
+Scanner inScanner = new Scanner(System.in);
+System.out.print (“Введите площадь круга: “);
+Int area = in.next.Int ();
+double diameter, length; 
+
+Далее пропишем число p. Оно является константой и равно 3.14. Выглядеть это будет так: !!!картинка!!! 
+import java.util.Scanner;
+public class Nomer1 {
+public static void main (String [] args)
+{
+Scanner inScanner = new Scanner(System.in);
+System.out.print (“Введите площадь круга: “);
+Int area = in.next.Int ();
+double diameter, length; 
+double p=3,14; 
+==Вывод==
+Шаг 1: предложить пользователю обозначить площадь круга. Назначим фиксированное значение площади (переменной area) в программе при написании кода. 
+Шаг 2: посчитаем диаметр и длину окружности по заданным формулам и присвоим результат выражений соответствующим переменным: 
+Diameter =Math.sqrt((4*Area)/p);
+Length=p*Diameter; . 
+!!!картинка!!! 
+import java.util.Scanner;
+public class Nomer1 {
+public static void main (String [] args)
+{
+Scanner inScanner = new Scanner(System.in);
+System.out.print (“Введите площадь круга: “);
+Int area = in.next.Int ();
+double diameter, length; 
+double p=3,14; 
+Diameter =Math.sqrt((4*Area)/p);
+Length=p*Diameter; 
+Шаг 3: отобразит значение Diameter на консоли с помощью метода System.out.printf.
+В результате полная программа имеет вид:
+import java.util.Scanner;
+public class Nomer1 {
+public static void main (String [] args)
+{
+Scanner inScanner = new Scanner(System.in);
+System.out.print (“Введите площадь круга: “);
+Int area = in.next.Int ();
+double diameter, length; 
+double p=3,14; 
+Diameter =Math.sqrt((4*Area)/p);
+Length=p*Diameter; 
+System.out.printf( “Диаметр: « +Diameter + “Длина окружности: “ + Length); 
+}
+} 
+
 =Концепции GitHab=
 [[https://user-images.githubusercontent.com/47585443/54605158-ac040480-4a59-11e9-9e74-09c3e2ff1a84.png]]
 {|!style="text-align:center;color:red"; 
@@ -69,10 +149,10 @@ public class Group {
 
 ===Реализация проекта===
 Участники:
-# Акмалиева Алия Алмазовна [mailto:aliusha.akmalieva@mail.ru]
+# Акмалиева Алия Алмазовна (добавить каждый свой)
 # Ахатова Алина Рашидовна [mailto:alinka.akhatova@mail.ru]
-# Мугафарова Зенфира Ниязовна [mailto:nafisa.mugafarova@mail.ru]
-# Сиротина Алена Алексеевна [mailto:sirotinaalenushk@mail.ru]
-# Султанов Азамат [mailto:sultanov-azamat1997@mail.ru]
-# Яфаева Лилия [mailto:yafaeva2015@mail.ru]
+# Мугафарова Зенфира Ниязовна 
+# Сиротина Алена Алексеевна 
+# Султанов Азамат 
+# Яфаева Лилия 
 [[https://user-images.githubusercontent.com/47585443/54605091-7b23cf80-4a59-11e9-8390-c02f63d2e1b0.png]]
